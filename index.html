@@ -1,2 +1,108 @@
-<!doctype html><html><head><meta charset="utf-8"><title>Mashuko Games</title></head>
-<body style="font-family:sans-serif;text-align:center;padding:40px"><h1>Mashuko Games</h1><p>Games for kids.</p></body></html>
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mashuko Games</title>
+<meta name="description" content="Mashuko Games makes fun, colorful mobile games for kids and families.">
+<link rel="icon" href="img/logo.png">
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;800&family=Nunito:wght@400;700&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --bg: #fff8f0; --card: #ffffff; --ink: #2d1b14; --muted: #7a6358;
+    --accent: #e0303f; --accent-dark: #b8202e; --line: #f1e2d6;
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--ink); font: 17px/1.55 Nunito, system-ui, sans-serif; }
+  a { color: inherit; }
+  .wrap { max-width: 1040px; margin: 0 auto; padding: 0 16px; }
+
+  header { padding: 56px 0 40px; text-align: center; }
+  header img { width: 96px; height: 96px; border-radius: 24px; box-shadow: 0 6px 20px rgba(0,0,0,.12); }
+  h1 { font: 800 clamp(36px, 6vw, 56px)/1.1 "Baloo 2", sans-serif; margin: 18px 0 8px; color: var(--accent); }
+  header p { margin: 0 auto; max-width: 560px; color: var(--muted); font-size: 19px; }
+
+  h2 { font: 800 30px/1.2 "Baloo 2", sans-serif; margin: 8px 0 20px; }
+  .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(290px, 1fr)); gap: 20px; }
+  .game { background: var(--card); border: 1px solid var(--line); border-radius: 20px; padding: 20px;
+          display: flex; flex-direction: column; gap: 12px; transition: transform .15s, box-shadow .15s; }
+  .game:hover { transform: translateY(-3px); box-shadow: 0 10px 28px rgba(80,30,10,.10); }
+  .top { display: flex; gap: 14px; align-items: center; }
+  .top img { width: 72px; height: 72px; border-radius: 18px; flex: none; }
+  .game h3 { font: 800 21px/1.2 "Baloo 2", sans-serif; margin: 0; }
+  .tag { font-size: 13px; color: var(--muted); }
+  .game p { margin: 0; color: var(--muted); flex: 1; }
+  .links { display: flex; gap: 14px; align-items: center; flex-wrap: wrap; }
+  .play { background: var(--accent); color: #fff; text-decoration: none; font-weight: 700;
+          padding: 9px 16px; border-radius: 999px; }
+  .play:hover { background: var(--accent-dark); }
+  .small { font-size: 14px; color: var(--muted); }
+
+  .about { margin: 56px auto 0; background: var(--card); border: 1px solid var(--line); border-radius: 20px; padding: 28px; }
+  .about p { margin: 0 0 10px; }
+  footer { text-align: center; color: var(--muted); font-size: 14px; padding: 40px 0 48px; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <img src="img/logo.png" alt="Mashuko Games logo">
+    <h1>Mashuko Games</h1>
+    <p>We make fun, colorful mobile games for kids and families: counting, memory, mazes and puzzles.</p>
+  </header>
+
+  <main>
+    <h2>Our games</h2>
+    <div class="grid">
+      <article class="game">
+        <div class="top"><img src="img/cherry.png" alt=""><div><h3>Cherry Rush: Counting Game</h3><div class="tag">Kids · Counting</div></div></div>
+        <p>Spin the spinner, pick cherries from your tree and learn to count. Play against the computer or with friends.</p>
+        <div class="links">
+          <a class="play" href="https://play.google.com/store/apps/details?id=com.mashukogames.HiHoCherryO">Get it on Google Play</a>
+          <a class="small" href="https://docs.google.com/document/d/1nbox3pHguuehDFZkc4dzBAI9INgD93shiyD6a-jKniE/edit?tab=t.0">Privacy policy</a>
+        </div>
+      </article>
+
+      <article class="game">
+        <div class="top"><img src="img/candy.png" alt=""><div><h3>Candy Workshop: Sort Puzzle</h3><div class="tag">Puzzle</div></div></div>
+        <p>Sort colorful candies, clear cookie layers, and solve tricky color puzzles!</p>
+        <div class="links"><a class="play" href="https://play.google.com/store/apps/details?id=com.mashukogames.candyworkshop">Get it on Google Play</a></div>
+      </article>
+
+      <article class="game">
+        <div class="top"><img src="img/supermarket.png" alt=""><div><h3>Supermarket Panic: Cart Escape</h3><div class="tag">Puzzle</div></div></div>
+        <p>Unblock the cart jam! Slide shopping carts to checkout in this brain puzzle.</p>
+        <div class="links"><a class="play" href="https://play.google.com/store/apps/details?id=com.mashukogames.supermarketpanic">Get it on Google Play</a></div>
+      </article>
+
+      <article class="game">
+        <div class="top"><img src="img/memory.png" alt=""><div><h3>Simon Says: Memory Surge</h3><div class="tag">Memory · Music</div></div></div>
+        <p>Watch, remember, repeat! A memory game with colors, music and famous tunes.</p>
+        <div class="links"><a class="play" href="https://play.google.com/store/apps/details?id=com.mashukogames.memorysurge">Get it on Google Play</a></div>
+      </article>
+
+      <article class="game">
+        <div class="top"><img src="img/maze.png" alt=""><div><h3>Maze Adventures game for kids</h3><div class="tag">Kids · Mazes</div></div></div>
+        <p>Find the way through colorful mazes. A fun and educational game for kids.</p>
+        <div class="links"><a class="play" href="https://play.google.com/store/apps/details?id=com.mashukogames.animals.mazesgames.mazeadventure">Get it on Google Play</a></div>
+      </article>
+
+      <article class="game">
+        <div class="top"><img src="img/crossed.png" alt=""><div><h3>Crossed You! 2 Player Duel</h3><div class="tag">2 players</div></div></div>
+        <p>Draw lines from dot to dot, but cross a line and your rival scores!</p>
+        <div class="links"><a class="play" href="https://play.google.com/store/apps/details?id=com.mashukogames.crossedyou">Get it on Google Play</a></div>
+      </article>
+    </div>
+
+    <section class="about">
+      <h2>About us</h2>
+      <p>Mashuko Games is a small independent studio that creates fun and challenging mobile games. Many of our games are made for young children, so we keep them simple, bright and easy to play.</p>
+      <p>All our games are free to download on <a href="https://play.google.com/store/apps/dev?id=5240790094733421757">Google Play</a>.</p>
+    </section>
+  </main>
+
+  <footer>© <span id="y">2026</span> Mashuko Games</footer>
+</div>
+<script>document.getElementById('y').textContent = new Date().getFullYear();</script>
+</body>
+</html>
